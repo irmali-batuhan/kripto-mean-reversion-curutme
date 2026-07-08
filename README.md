@@ -1,3 +1,5 @@
+🇹🇷 **Türkçe** &nbsp;|&nbsp; 🇬🇧 [English](README.en.md)
+
 # n8n Kripto Al-Sat Botu — bir çürütme çalışması
 
 > **Bu bot para kazandırmıyor. Bu repo, onu nasıl ölçtüğümün kaydıdır.**
