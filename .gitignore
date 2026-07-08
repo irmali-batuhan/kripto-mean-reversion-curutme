@@ -1,0 +1,24 @@
+# ---- SIRLAR: asla commit etme ----
+.env
+binance-testnet-keys.txt
+*.key
+*.pem
+
+# ---- calisma zamani durumu (kisisel islem gecmisi icerir) ----
+bot-state.json
+bot-lock.json
+daily-history.jsonl
+uptime-ticks.json
+*.bak-*
+
+# ---- isletim sistemi / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ---- bagimliliklar ----
+node_modules/
+
+# ---- Claude Code yerel ayarlari (kisisel) ----
+.claude/

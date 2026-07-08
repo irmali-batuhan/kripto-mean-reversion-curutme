@@ -1,0 +1,48 @@
+########## SLIP=0 ##########
+====================================================================================
+⏱  1d  (22/30 sembol, 365 gun, net komisyon dahil)
+   Benchmark BTC al-tut: -44.06%
+VARYANT        Final $   Getiri %   Alım  Satım  İsabet %   MaxDD %      PF
+------------------------------------------------------------------------------------
+BASE           $450.64     -54.94    311    308      13.3      55.1    0.10
+COMBO          $986.82      -1.32     37     37      35.1      16.3    0.94
+MR_TP15       $1004.99      +0.50     40     40      60.0       9.6    1.04
+------------------------------------------------------------------------------------
+🏆 1d en iyi: MR_TP15 -> $1004.99 (+0.50%)
+NOTLAR:
+- Komisyon MARKET=taker; resmi VIP0 %0.1 (FEE ile degistir; BNB indirimli %0.075). Slippage SLIP ile.
+- REGIME/COMBO: sadece BTC>EMA200 (yukselis rejimi) iken yeni alim.
+- Pozitif bir varyant CIKARSA bile: farkli pencerede walk-forward + forward-test (KAPI B) sart. Asiri-uydurmaya dikkat.
+
+########## SLIP=0.03 ##########
+====================================================================================
+⏱  1d  (22/30 sembol, 365 gun, net komisyon dahil)
+   Benchmark BTC al-tut: -44.07%
+VARYANT        Final $   Getiri %   Alım  Satım  İsabet %   MaxDD %      PF
+------------------------------------------------------------------------------------
+BASE           $444.67     -55.53    311    308      13.0      55.7    0.10
+COMBO          $985.33      -1.47     37     37      35.1      16.4    0.93
+MR_TP15       $1003.24      +0.32     40     40      60.0       9.7    1.03
+------------------------------------------------------------------------------------
+🏆 1d en iyi: MR_TP15 -> $1003.24 (+0.32%)
+NOTLAR:
+- Komisyon MARKET=taker; resmi VIP0 %0.1 (FEE ile degistir; BNB indirimli %0.075). Slippage SLIP ile.
+- REGIME/COMBO: sadece BTC>EMA200 (yukselis rejimi) iken yeni alim.
+- Pozitif bir varyant CIKARSA bile: farkli pencerede walk-forward + forward-test (KAPI B) sart. Asiri-uydurmaya dikkat.
+
+########## SLIP=0.10 ##########
+====================================================================================
+⏱  1d  (22/30 sembol, 365 gun, net komisyon dahil)
+   Benchmark BTC al-tut: -44.09%
+VARYANT        Final $   Getiri %   Alım  Satım  İsabet %   MaxDD %      PF
+------------------------------------------------------------------------------------
+BASE           $431.06     -56.89    311    308      12.0      57.0    0.09
+COMBO          $981.88      -1.81     37     37      35.1      16.6    0.91
+MR_TP15        $999.16      -0.08     40     40      60.0       9.7    0.99
+------------------------------------------------------------------------------------
+🏆 1d en iyi: MR_TP15 -> $999.16 (-0.08%)
+NOTLAR:
+- Komisyon MARKET=taker; resmi VIP0 %0.1 (FEE ile degistir; BNB indirimli %0.075). Slippage SLIP ile.
+- REGIME/COMBO: sadece BTC>EMA200 (yukselis rejimi) iken yeni alim.
+- Pozitif bir varyant CIKARSA bile: farkli pencerede walk-forward + forward-test (KAPI B) sart. Asiri-uydurmaya dikkat.
+

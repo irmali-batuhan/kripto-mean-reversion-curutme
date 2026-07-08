@@ -1,0 +1,25 @@
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n
+    container_name: n8n
+    restart: always
+    ports:
+      - "5678:5678"
+    environment:
+      - GENERIC_TIMEZONE=Europe/Istanbul
+      - N8N_SECURE_COOKIE=false
+      # Code node icinde HMAC imzasi icin crypto modulune izin ver
+      - NODE_FUNCTION_ALLOW_BUILTIN=crypto,fs
+      # Code node icinden $env ile ortam degiskenlerine erisime izin ver
+      - N8N_BLOCK_ENV_ACCESS_IN_NODE=false
+      # Binance Spot Testnet API anahtarlari (.env dosyasindan gelir)
+      - BINANCE_TESTNET_KEY=${BINANCE_TESTNET_KEY:-}
+      - BINANCE_TESTNET_SECRET=${BINANCE_TESTNET_SECRET:-}
+      # Telegram bot (Code node bildirim/buton/polling icin)
+      - TELEGRAM_BOT_TOKEN=${TELEGRAM_BOT_TOKEN:-}
+      - TELEGRAM_CHAT_ID=${TELEGRAM_CHAT_ID:-}
+    volumes:
+      - n8n_data:/home/node/.n8n
+
+volumes:
+  n8n_data:
