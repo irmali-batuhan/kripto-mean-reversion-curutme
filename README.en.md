@@ -6,6 +6,9 @@
 >
 > Do not use it with real money. The reasons are listed below, one by one.
 
+> [!NOTE]
+> **This project is discontinued.** The bot was shut down on 2026-07-08 and development has stopped. The code and measurements are left as they were; there will be no maintenance, and issues/PRs may go unanswered. Because of the result below, I no longer pursue this strategy — or active trading in general. The repo stands as a starting point, and a warning, for the curious.
+
 A crypto trading bot running on [n8n](https://n8n.io), wired to Binance Spot Testnet, using a mean-reversion (buy-the-dip) strategy. Alongside it: a backtesting engine that tested that strategy against five years of data and **refuted it**.
 
 *(The repo name, `kripto-mean-reversion-curutme`, is Turkish — "çürütme" means "refutation".)*

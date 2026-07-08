@@ -6,6 +6,9 @@
 >
 > Gerçek parayla kullanmayın. Nedenleri aşağıda, tek tek.
 
+> [!NOTE]
+> **Bu proje sonlandırıldı.** Bot 2026-07-08'de durduruldu, geliştirme devam etmiyor. Kod ve ölçümler olduğu gibi bırakıldı; bakım yapılmayacak, issue/PR'lara yanıt verilmeyebilir. Aşağıdaki sonuç sebebiyle bu stratejiyi — ve genel olarak aktif trading'i — sürdürmüyorum. Repo, meraklısına bir başlangıç noktası ve bir uyarı olarak duruyor.
+
 n8n üzerinde çalışan, Binance Spot Testnet'e bağlı, mean-reversion (dip-alım) stratejili bir kripto al-sat botu. Yanında da botun stratejisini beş yıllık veriyle test edip **çürüten** bir backtest motoru.
 
 Sonucu baştan söylüyorum ki kimse umutlanıp aşağı kaydırmasın:
